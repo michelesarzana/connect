@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-11-28",
- "generato_alle": "11:24",
+ "generato_alle": "19:56",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -2773,8 +2773,8 @@
     },
     {
      "data": "2026-11-28",
-     "valore": 72.0,
-     "media_7gg": 71.86
+     "valore": 75.0,
+     "media_7gg": 72.29
     }
    ],
    "body_battery_min": [
@@ -3077,8 +3077,8 @@
     },
     {
      "data": "2026-11-28",
-     "valore": 14.0,
-     "media_7gg": 32.29
+     "valore": 22.0,
+     "media_7gg": 33.43
     }
    ],
    "passi": [
@@ -3229,8 +3229,8 @@
     },
     {
      "data": "2026-11-28",
-     "valore": 569.0,
-     "media_7gg": 7005.43
+     "valore": 9366.0,
+     "media_7gg": 8262.14
     }
    ],
    "peso_kg": [
@@ -4157,17 +4157,17 @@
     "giorni_7gg": 7
    },
    "stress": {
-    "media_7gg": 32.29,
+    "media_7gg": 33.43,
     "media_28gg_prec": 28.29,
     "giorni_7gg": 7
    },
    "body_battery_max": {
-    "media_7gg": 71.86,
+    "media_7gg": 72.29,
     "media_28gg_prec": 85.29,
     "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 7005.43,
+    "media_7gg": 8262.14,
     "media_28gg_prec": 15075.0,
     "giorni_7gg": 7
    },
@@ -4571,7 +4571,7 @@
   "disponibile": true,
   "livello": "spingi",
   "frase": "Segnali buoni: è un giorno adatto a qualità o volume.",
-  "punteggio": 2,
+  "punteggio": 3,
   "fattori": [
    {
     "nome": "HRV",
@@ -4593,9 +4593,9 @@
    },
    {
     "nome": "Body Battery",
-    "valore": "72",
+    "valore": "75",
     "rif": "media 7 giorni 67",
-    "punti": 0
+    "punti": 1
    },
    {
     "nome": "Carico",

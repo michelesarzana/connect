@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-11-29",
- "generato_alle": "01:36",
+ "generato_alle": "09:45",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -2177,6 +2177,11 @@
      "data": "2026-11-28",
      "valore": 7.02,
      "media_7gg": 7.15
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 9.21,
+     "media_7gg": 7.11
     }
    ],
    "sonno_punteggio": [
@@ -2324,6 +2329,11 @@
      "data": "2026-11-28",
      "valore": 82.0,
      "media_7gg": 74.14
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 82.0,
+     "media_7gg": 73.57
     }
    ],
    "hrv": [
@@ -2455,6 +2465,11 @@
     {
      "data": "2026-11-28",
      "valore": 88.0,
+     "media_7gg": 72.86
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 84.0,
      "media_7gg": 72.86
     }
    ],
@@ -2603,6 +2618,11 @@
      "data": "2026-11-28",
      "valore": 43.0,
      "media_7gg": 41.86
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 45.0,
+     "media_7gg": 42.57
     }
    ],
    "body_battery_max": [
@@ -2750,6 +2770,11 @@
      "data": "2026-11-28",
      "valore": 75.0,
      "media_7gg": 72.29
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 98.0,
+     "media_7gg": 72.71
     }
    ],
    "body_battery_min": [
@@ -2897,6 +2922,11 @@
      "data": "2026-11-28",
      "valore": 5.0,
      "media_7gg": 12.14
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 50.0,
+     "media_7gg": 17.43
     }
    ],
    "stress": [
@@ -3044,6 +3074,11 @@
      "data": "2026-11-28",
      "valore": 22.0,
      "media_7gg": 33.43
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 16.0,
+     "media_7gg": 30.86
     }
    ],
    "passi": [
@@ -3189,8 +3224,13 @@
     },
     {
      "data": "2026-11-28",
-     "valore": 9366.0,
-     "media_7gg": 8262.14
+     "valore": 10368.0,
+     "media_7gg": 8405.29
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 97.0,
+     "media_7gg": 7834.29
     }
    ],
    "peso_kg": [
@@ -3440,6 +3480,11 @@
      "data": "2026-11-28",
      "valore": 93.0,
      "media_7gg": 94.29
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 94.0,
+     "media_7gg": 94.14
     }
    ],
    "sonno_profondo_min": [
@@ -3587,6 +3632,11 @@
      "data": "2026-11-28",
      "valore": 42.0,
      "media_7gg": 50.0
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 36.0,
+     "media_7gg": 46.29
     }
    ],
    "sonno_rem_min": [
@@ -3734,6 +3784,11 @@
      "data": "2026-11-28",
      "valore": 93.0,
      "media_7gg": 90.14
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 214.0,
+     "media_7gg": 104.57
     }
    ],
    "sonno_leggero_min": [
@@ -3881,6 +3936,11 @@
      "data": "2026-11-28",
      "valore": 287.0,
      "media_7gg": 289.14
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 303.0,
+     "media_7gg": 276.14
     }
    ],
    "sonno_sveglio_min": [
@@ -4028,6 +4088,11 @@
      "data": "2026-11-28",
      "valore": 5.0,
      "media_7gg": 10.14
+    },
+    {
+     "data": "2026-11-29",
+     "valore": 14.0,
+     "media_7gg": 8.14
     }
    ]
   },
@@ -4060,65 +4125,65 @@
    "L'ultimo giorno è parziale: passi, stress e Body Battery sono quelli accumulati finora. Il sonno è quello della notte appena conclusa."
   ],
   "fasi_sonno": {
-   "data": "2026-11-28",
+   "data": "2026-11-29",
    "ultima_notte_min": {
-    "profondo": 42.0,
-    "rem": 93.0,
-    "leggero": 287.0,
-    "sveglio": 5.0
+    "profondo": 36.0,
+    "rem": 214.0,
+    "leggero": 303.0,
+    "sveglio": 14.0
    },
    "media_7gg_min": {
-    "profondo": 48.0,
-    "rem": 86.0,
-    "leggero": 272.0,
-    "sveglio": 7.0
+    "profondo": 46.0,
+    "rem": 105.0,
+    "leggero": 276.0,
+    "sveglio": 8.0
    },
-   "giorni_7gg": 6
+   "giorni_7gg": 7
   },
   "sintesi": {
    "sonno_ore": {
-    "media_7gg": 6.77,
+    "media_7gg": 7.11,
     "media_28gg_prec": 7.27,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "hrv": {
-    "media_7gg": 71.0,
+    "media_7gg": 72.86,
     "media_28gg_prec": 80.6,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "stress": {
-    "media_7gg": 33.33,
+    "media_7gg": 30.86,
     "media_28gg_prec": 28.46,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "body_battery_max": {
-    "media_7gg": 68.5,
+    "media_7gg": 72.71,
     "media_28gg_prec": 86.25,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 8956.83,
+    "media_7gg": 7834.29,
     "media_28gg_prec": 14702.54,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "sonno_punteggio": {
-    "media_7gg": 72.17,
+    "media_7gg": 73.57,
     "media_28gg_prec": 78.61,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "fc_riposo": {
-    "media_7gg": 42.17,
+    "media_7gg": 42.57,
     "media_28gg_prec": 41.04,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "spo2": {
-    "media_7gg": 94.17,
+    "media_7gg": 94.14,
     "media_28gg_prec": 94.32,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    }
   },
   "hrv_stato_30gg": {
-   "BALANCED": 23,
+   "BALANCED": 24,
    "UNBALANCED": 3
   }
  },
@@ -4499,32 +4564,32 @@
  },
  "prontezza": {
   "disponibile": true,
-  "livello": "spingi",
-  "frase": "Segnali buoni: è un giorno adatto a qualità o volume.",
+  "livello": "normale",
+  "frase": "Giornata normale: allenamento come da programma.",
   "punteggio": 3,
   "fattori": [
    {
     "nome": "HRV",
-    "valore": "88 ms",
-    "rif": "media 7 notti 66",
+    "valore": "84 ms",
+    "rif": "media 7 notti 73",
     "punti": 1
    },
    {
     "nome": "Sonno",
-    "valore": "7,0 h",
+    "valore": "9,2 h",
     "rif": "media 28 notti 7,1",
-    "punti": 0
+    "punti": 1
    },
    {
     "nome": "Battito a riposo",
-    "valore": "43 bpm",
+    "valore": "45 bpm",
     "rif": "media 7 giorni 42",
-    "punti": 0
+    "punti": -1
    },
    {
     "nome": "Body Battery",
-    "valore": "75",
-    "rif": "media 7 giorni 67",
+    "valore": "98",
+    "rif": "media 7 giorni 72",
     "punti": 1
    },
    {

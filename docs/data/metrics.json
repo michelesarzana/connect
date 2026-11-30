@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-11-30",
- "generato_alle": "09:16",
+ "generato_alle": "22:28",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -2421,34 +2421,39 @@
      "media_7gg": 85.29
     },
     {
+     "data": "2026-11-19",
+     "valore": 91.0,
+     "media_7gg": 82.25
+    },
+    {
      "data": "2026-11-20",
      "valore": 93.0,
-     "media_7gg": 82.67
+     "media_7gg": 84.75
     },
     {
      "data": "2026-11-21",
      "valore": 38.0,
-     "media_7gg": 68.33
+     "media_7gg": 74.0
     },
     {
      "data": "2026-11-22",
      "valore": 84.0,
-     "media_7gg": 71.67
+     "media_7gg": 76.5
     },
     {
      "data": "2026-11-23",
      "valore": 82.0,
-     "media_7gg": 74.25
+     "media_7gg": 77.6
     },
     {
      "data": "2026-11-24",
      "valore": 41.0,
-     "media_7gg": 67.6
+     "media_7gg": 71.5
     },
     {
      "data": "2026-11-25",
      "valore": 73.0,
-     "media_7gg": 68.5
+     "media_7gg": 71.71
     },
     {
      "data": "2026-11-26",
@@ -2923,13 +2928,13 @@
     },
     {
      "data": "2026-11-29",
-     "valore": 32.0,
-     "media_7gg": 14.86
+     "valore": 28.0,
+     "media_7gg": 14.29
     },
     {
      "data": "2026-11-30",
-     "valore": 31.0,
-     "media_7gg": 16.29
+     "valore": 17.0,
+     "media_7gg": 13.71
     }
    ],
    "stress": [
@@ -3075,13 +3080,13 @@
     },
     {
      "data": "2026-11-29",
-     "valore": 31.0,
-     "media_7gg": 33.0
+     "valore": 33.0,
+     "media_7gg": 33.29
     },
     {
      "data": "2026-11-30",
-     "valore": 15.0,
-     "media_7gg": 30.43
+     "valore": 40.0,
+     "media_7gg": 34.29
     }
    ],
    "passi": [
@@ -3227,13 +3232,13 @@
     },
     {
      "data": "2026-11-29",
-     "valore": 11056.0,
-     "media_7gg": 9399.86
+     "valore": 11372.0,
+     "media_7gg": 9445.0
     },
     {
      "data": "2026-11-30",
-     "valore": 2619.0,
-     "media_7gg": 8467.43
+     "valore": 14453.0,
+     "media_7gg": 10203.14
     }
    ],
    "peso_kg": [
@@ -4156,11 +4161,11 @@
    },
    "hrv": {
     "media_7gg": 73.29,
-    "media_28gg_prec": 79.17,
+    "media_28gg_prec": 79.64,
     "giorni_7gg": 7
    },
    "stress": {
-    "media_7gg": 30.43,
+    "media_7gg": 34.29,
     "media_28gg_prec": 28.82,
     "giorni_7gg": 7
    },
@@ -4170,7 +4175,7 @@
     "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 8467.43,
+    "media_7gg": 10203.14,
     "media_28gg_prec": 14297.43,
     "giorni_7gg": 7
    },
@@ -4191,7 +4196,7 @@
    }
   },
   "hrv_stato_30gg": {
-   "BALANCED": 23,
+   "BALANCED": 24,
    "UNBALANCED": 3
   }
  },

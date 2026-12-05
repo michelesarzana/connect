@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-05",
- "generato_alle": "00:55",
+ "generato_alle": "08:43",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -2774,8 +2774,8 @@
     },
     {
      "data": "2026-12-05",
-     "valore": 15.0,
-     "media_7gg": 80.29
+     "valore": 36.0,
+     "media_7gg": 83.29
     }
    ],
    "body_battery_min": [
@@ -3078,8 +3078,8 @@
     },
     {
      "data": "2026-12-05",
-     "valore": 67.0,
-     "media_7gg": 34.14
+     "valore": 49.0,
+     "media_7gg": 31.57
     }
    ],
    "passi": [
@@ -3227,6 +3227,11 @@
      "data": "2026-12-04",
      "valore": 14053.0,
      "media_7gg": 10818.57
+    },
+    {
+     "data": "2026-12-05",
+     "valore": 127.0,
+     "media_7gg": 9355.57
     }
    ],
    "peso_kg": [
@@ -3484,8 +3489,8 @@
     },
     {
      "data": "2026-12-05",
-     "valore": 96.0,
-     "media_7gg": 95.0
+     "valore": 95.0,
+     "media_7gg": 94.86
     }
    ],
    "sonno_profondo_min": [
@@ -4133,19 +4138,19 @@
     "giorni_7gg": 6
    },
    "stress": {
-    "media_7gg": 34.14,
+    "media_7gg": 31.57,
     "media_28gg_prec": 29.64,
     "giorni_7gg": 7
    },
    "body_battery_max": {
-    "media_7gg": 80.29,
+    "media_7gg": 83.29,
     "media_28gg_prec": 81.86,
     "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 10893.67,
+    "media_7gg": 9355.57,
     "media_28gg_prec": 13491.25,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "sonno_punteggio": {
     "media_7gg": 83.67,
@@ -4158,7 +4163,7 @@
     "giorni_7gg": 7
    },
    "spo2": {
-    "media_7gg": 95.0,
+    "media_7gg": 94.86,
     "media_28gg_prec": 94.21,
     "giorni_7gg": 7
    }
@@ -4569,7 +4574,7 @@
    },
    {
     "nome": "Body Battery",
-    "valore": "15",
+    "valore": "36",
     "rif": "media 7 giorni 89",
     "punti": -1
    },

@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-14",
- "generato_alle": "06:05",
+ "generato_alle": "23:35",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -1227,13 +1227,17 @@
    {
     "data": "2026-12-11",
     "kg": 80.2
+   },
+   {
+    "data": "2026-12-14",
+    "kg": 82.3
    }
   ],
-  "attuale": 80.2,
-  "data_attuale": "2026-12-11",
-  "trend_kg_sett": -1.0,
-  "settimane_al_target": null,
-  "data_stimata": null
+  "attuale": 82.3,
+  "data_attuale": "2026-12-14",
+  "trend_kg_sett": -0.74,
+  "settimane_al_target": 0.4,
+  "data_stimata": "2026-12-17"
  },
  "data_riferimento": "2026-12-14",
  "ultima_attivita": "2026-12-13",
@@ -2201,6 +2205,11 @@
      "data": "2026-12-13",
      "valore": 7.37,
      "media_7gg": 7.88
+    },
+    {
+     "data": "2026-12-14",
+     "valore": 8.58,
+     "media_7gg": 7.86
     }
    ],
    "sonno_punteggio": [
@@ -2348,6 +2357,11 @@
      "data": "2026-12-13",
      "valore": 45.0,
      "media_7gg": 73.71
+    },
+    {
+     "data": "2026-12-14",
+     "valore": 79.0,
+     "media_7gg": 73.43
     }
    ],
    "hrv": [
@@ -2427,39 +2441,34 @@
      "media_7gg": 72.86
     },
     {
-     "data": "2026-12-03",
-     "valore": 91.0,
-     "media_7gg": 78.75
-    },
-    {
      "data": "2026-12-04",
      "valore": 96.0,
-     "media_7gg": 89.75
+     "media_7gg": 89.33
     },
     {
      "data": "2026-12-05",
      "valore": 47.0,
-     "media_7gg": 79.5
+     "media_7gg": 75.67
     },
     {
      "data": "2026-12-06",
      "valore": 86.0,
-     "media_7gg": 80.0
+     "media_7gg": 76.33
     },
     {
      "data": "2026-12-07",
      "valore": 61.0,
-     "media_7gg": 76.2
+     "media_7gg": 72.5
     },
     {
      "data": "2026-12-08",
      "valore": 81.0,
-     "media_7gg": 77.0
+     "media_7gg": 74.2
     },
     {
      "data": "2026-12-09",
      "valore": 54.0,
-     "media_7gg": 73.71
+     "media_7gg": 70.83
     },
     {
      "data": "2026-12-10",
@@ -2480,6 +2489,11 @@
      "data": "2026-12-13",
      "valore": 29.0,
      "media_7gg": 63.29
+    },
+    {
+     "data": "2026-12-14",
+     "valore": 70.0,
+     "media_7gg": 64.57
     }
    ],
    "fc_riposo": [
@@ -2630,8 +2644,8 @@
     },
     {
      "data": "2026-12-14",
-     "valore": 49.0,
-     "media_7gg": 45.29
+     "valore": 46.0,
+     "media_7gg": 44.86
     }
    ],
    "body_battery_max": [
@@ -2782,8 +2796,8 @@
     },
     {
      "data": "2026-12-14",
-     "valore": 17.0,
-     "media_7gg": 65.57
+     "valore": 64.0,
+     "media_7gg": 72.29
     }
    ],
    "body_battery_min": [
@@ -3086,8 +3100,8 @@
     },
     {
      "data": "2026-12-14",
-     "valore": 23.0,
-     "media_7gg": 34.86
+     "valore": 22.0,
+     "media_7gg": 34.71
     }
    ],
    "passi": [
@@ -3238,8 +3252,8 @@
     },
     {
      "data": "2026-12-14",
-     "valore": 25.0,
-     "media_7gg": 8490.71
+     "valore": 4107.0,
+     "media_7gg": 9073.86
     }
    ],
    "peso_kg": [
@@ -3332,6 +3346,11 @@
      "data": "2026-12-11",
      "valore": 80.2,
      "media_7gg": null
+    },
+    {
+     "data": "2026-12-14",
+     "valore": 82.3,
+     "media_7gg": 80.47
     }
    ],
    "spo2": [
@@ -3482,8 +3501,8 @@
     },
     {
      "data": "2026-12-14",
-     "valore": 95.0,
-     "media_7gg": 95.43
+     "valore": 94.0,
+     "media_7gg": 95.29
     }
    ],
    "sonno_profondo_min": [
@@ -3631,6 +3650,11 @@
      "data": "2026-12-13",
      "valore": 41.0,
      "media_7gg": 43.71
+    },
+    {
+     "data": "2026-12-14",
+     "valore": 71.0,
+     "media_7gg": 47.43
     }
    ],
    "sonno_rem_min": [
@@ -3778,6 +3802,11 @@
      "data": "2026-12-13",
      "valore": 72.0,
      "media_7gg": 126.0
+    },
+    {
+     "data": "2026-12-14",
+     "valore": 45.0,
+     "media_7gg": 108.29
     }
    ],
    "sonno_leggero_min": [
@@ -3925,6 +3954,11 @@
      "data": "2026-12-13",
      "valore": 329.0,
      "media_7gg": 303.43
+    },
+    {
+     "data": "2026-12-14",
+     "valore": 399.0,
+     "media_7gg": 315.86
     }
    ],
    "sonno_sveglio_min": [
@@ -4072,6 +4106,11 @@
      "data": "2026-12-13",
      "valore": 86.0,
      "media_7gg": 19.29
+    },
+    {
+     "data": "2026-12-14",
+     "valore": 2.0,
+     "media_7gg": 17.86
     }
    ]
   },
@@ -4104,66 +4143,66 @@
    "L'ultimo giorno è parziale: passi, stress e Body Battery sono quelli accumulati finora. Il sonno è quello della notte appena conclusa."
   ],
   "fasi_sonno": {
-   "data": "2026-12-13",
+   "data": "2026-12-14",
    "ultima_notte_min": {
-    "profondo": 41.0,
-    "rem": 72.0,
-    "leggero": 329.0,
-    "sveglio": 86.0
+    "profondo": 71.0,
+    "rem": 45.0,
+    "leggero": 399.0,
+    "sveglio": 2.0
    },
    "media_7gg_min": {
-    "profondo": 44.0,
-    "rem": 119.0,
-    "leggero": 302.0,
-    "sveglio": 20.0
+    "profondo": 47.0,
+    "rem": 108.0,
+    "leggero": 316.0,
+    "sveglio": 18.0
    },
-   "giorni_7gg": 6
+   "giorni_7gg": 7
   },
   "sintesi": {
    "sonno_ore": {
-    "media_7gg": 7.74,
+    "media_7gg": 7.86,
     "media_28gg_prec": 7.48,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "hrv": {
-    "media_7gg": 63.67,
-    "media_28gg_prec": 78.56,
-    "giorni_7gg": 6
+    "media_7gg": 64.57,
+    "media_28gg_prec": 78.04,
+    "giorni_7gg": 7
    },
    "stress": {
-    "media_7gg": 34.86,
+    "media_7gg": 34.71,
     "media_28gg_prec": 29.86,
     "giorni_7gg": 7
    },
    "body_battery_max": {
-    "media_7gg": 65.57,
+    "media_7gg": 72.29,
     "media_28gg_prec": 82.32,
     "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 8490.71,
+    "media_7gg": 9073.86,
     "media_28gg_prec": 12035.39,
     "giorni_7gg": 7
    },
    "sonno_punteggio": {
-    "media_7gg": 72.5,
+    "media_7gg": 73.43,
     "media_28gg_prec": 78.32,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "fc_riposo": {
-    "media_7gg": 45.29,
+    "media_7gg": 44.86,
     "media_28gg_prec": 41.89,
     "giorni_7gg": 7
    },
    "spo2": {
-    "media_7gg": 95.43,
+    "media_7gg": 95.29,
     "media_28gg_prec": 94.43,
     "giorni_7gg": 7
    }
   },
   "hrv_stato_30gg": {
-   "BALANCED": 22,
-   "UNBALANCED": 4
+   "BALANCED": 21,
+   "UNBALANCED": 5
   }
  },
  "ultime_attivita": [
@@ -4442,11 +4481,10 @@
    "Rispetto alle 4 settimane prima: meglio sonno; peggio punteggio del sonno, battito a riposo, HRV e stress.",
    "Carico basso, sotto l'abituale. Il picco degli ultimi 90 giorni è stato 2,32 l'11 dicembre.",
    "Dopo i giorni più pesanti l'HRV della notte resta simile agli altri (77 contro 78 ms): il recupero tiene.",
-   "HRV di stanotte 29 ms, sotto la media della settimana (71): vale la pena ascoltare come stai.",
    "Per il menisco contano più fisioterapista e sensazioni di questi numeri."
   ],
   "proiezioni": [
-   "Peso 80,2 kg: target di 82 kg raggiunto.",
+   "Al ritmo degli ultimi 30 giorni (−0,7 kg a settimana) arrivi a 82 kg in circa 0 settimane, verso metà dicembre.",
    "Settimana in corso: 0,0 km. Per la tua media (26,1 km) ne mancano 26,1 entro domenica.",
    "Dicembre: 16,6 km finora, al ritmo attuale circa 37 a fine mese (novembre: 88)."
   ]
@@ -4544,33 +4582,33 @@
  },
  "prontezza": {
   "disponibile": true,
-  "livello": "scarica",
-  "frase": "Giornata da scarico: facile, corta o riposo.",
-  "punteggio": -2,
+  "livello": "normale",
+  "frase": "Giornata normale: allenamento come da programma.",
+  "punteggio": 1,
   "fattori": [
    {
     "nome": "HRV",
-    "valore": "29 ms",
-    "rif": "media 7 notti 71",
+    "valore": "70 ms",
+    "rif": "media 7 notti 63",
     "punti": -1
    },
    {
     "nome": "Sonno",
-    "valore": "7,4 h",
+    "valore": "8,6 h",
     "rif": "media 28 notti 7,6",
-    "punti": 0
+    "punti": 1
    },
    {
     "nome": "Battito a riposo",
-    "valore": "49 bpm",
+    "valore": "46 bpm",
     "rif": "media 7 giorni 45",
-    "punti": -1
+    "punti": 0
    },
    {
     "nome": "Body Battery",
-    "valore": "17",
+    "valore": "64",
     "rif": "media 7 giorni 73",
-    "punti": -1
+    "punti": 0
    },
    {
     "nome": "Carico",

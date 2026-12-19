@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-19",
- "generato_alle": "02:17",
+ "generato_alle": "07:18",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -2447,44 +2447,34 @@
      "media_7gg": 87.71
     },
     {
-     "data": "2026-12-07",
-     "valore": 61.0,
-     "media_7gg": 83.6
-    },
-    {
-     "data": "2026-12-08",
-     "valore": 81.0,
-     "media_7gg": 84.8
-    },
-    {
      "data": "2026-12-09",
      "valore": 54.0,
-     "media_7gg": 76.6
+     "media_7gg": 80.33
     },
     {
      "data": "2026-12-10",
      "valore": 91.0,
-     "media_7gg": 76.6
+     "media_7gg": 80.33
     },
     {
      "data": "2026-12-11",
      "valore": 74.0,
-     "media_7gg": 72.2
+     "media_7gg": 73.0
     },
     {
      "data": "2026-12-12",
      "valore": 53.0,
-     "media_7gg": 69.0
+     "media_7gg": 68.0
     },
     {
      "data": "2026-12-13",
      "valore": 29.0,
-     "media_7gg": 63.29
+     "media_7gg": 60.2
     },
     {
      "data": "2026-12-14",
      "valore": 70.0,
-     "media_7gg": 64.57
+     "media_7gg": 61.83
     },
     {
      "data": "2026-12-15",
@@ -4152,7 +4142,7 @@
    },
    "hrv": {
     "media_7gg": 56.5,
-    "media_28gg_prec": 77.0,
+    "media_28gg_prec": 77.5,
     "giorni_7gg": 6
    },
    "stress": {
@@ -4187,7 +4177,7 @@
    }
   },
   "hrv_stato_30gg": {
-   "BALANCED": 18,
+   "BALANCED": 16,
    "UNBALANCED": 8,
    "LOW": 1
   }
@@ -4467,7 +4457,6 @@
   "recupero": [
    "Rispetto alle 4 settimane prima: peggio sonno, punteggio del sonno, battito a riposo, HRV e stress.",
    "Carico basso, sotto l'abituale. Il picco degli ultimi 90 giorni è stato 2,32 l'11 dicembre.",
-   "Dopo i giorni più pesanti l'HRV della notte resta simile agli altri (77 contro 78 ms): il recupero tiene.",
    "HRV di stanotte 32 ms, sotto la media della settimana (62): vale la pena ascoltare come stai.",
    "Per il menisco contano più fisioterapista e sensazioni di questi numeri."
   ],

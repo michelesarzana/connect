@@ -1,6 +1,6 @@
 {
- "generato_il": "2026-12-18",
- "generato_alle": "22:58",
+ "generato_il": "2026-12-19",
+ "generato_alle": "02:17",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -1251,11 +1251,11 @@
   ],
   "attuale": 80.4,
   "data_attuale": "2026-12-18",
-  "trend_kg_sett": -0.67,
+  "trend_kg_sett": -0.68,
   "settimane_al_target": null,
   "data_stimata": null
  },
- "data_riferimento": "2026-12-18",
+ "data_riferimento": "2026-12-19",
  "ultima_attivita": "2026-12-18",
  "fonte_attivita": "LIVE",
  "dati_aggiornati": true,
@@ -1268,12 +1268,12 @@
  "kpi": {
   "7g": {
    "periodo": [
-    "2026-12-12",
-    "2026-12-18"
+    "2026-12-13",
+    "2026-12-19"
    ],
    "periodo_precedente": [
-    "2026-12-05",
-    "2026-12-11"
+    "2026-12-06",
+    "2026-12-12"
    ],
    "corrente": {
     "km": 0.0,
@@ -1284,29 +1284,29 @@
     "uscite_corsa": 0
    },
    "precedente": {
-    "km": 16.6,
-    "dislivello_m": 853.0,
-    "ore": 6.04,
-    "uscite": 5,
+    "km": 10.8,
+    "dislivello_m": 561.0,
+    "ore": 4.11,
+    "uscite": 4,
     "passo_corsa_min_km": null,
     "uscite_corsa": 0
    },
    "variazione_pct": {
     "km": -100.0,
     "dislivello_m": -100.0,
-    "ore": -79.6,
-    "uscite": -20.0,
+    "ore": -70.1,
+    "uscite": 0.0,
     "passo_corsa_min_km": null
    }
   },
   "30g": {
    "periodo": [
-    "2026-11-19",
-    "2026-12-18"
+    "2026-11-20",
+    "2026-12-19"
    ],
    "periodo_precedente": [
-    "2026-10-20",
-    "2026-11-18"
+    "2026-10-21",
+    "2026-11-19"
    ],
    "corrente": {
     "km": 16.6,
@@ -1317,18 +1317,18 @@
     "uscite_corsa": 0
    },
    "precedente": {
-    "km": 149.4,
-    "dislivello_m": 959.0,
-    "ore": 15.19,
-    "uscite": 20,
-    "passo_corsa_min_km": 5.43,
-    "uscite_corsa": 15
+    "km": 139.2,
+    "dislivello_m": 944.0,
+    "ore": 14.29,
+    "uscite": 19,
+    "passo_corsa_min_km": 5.44,
+    "uscite_corsa": 14
    },
    "variazione_pct": {
-    "km": -88.9,
-    "dislivello_m": -11.1,
-    "ore": -36.9,
-    "uscite": -20.0,
+    "km": -88.1,
+    "dislivello_m": -9.6,
+    "ore": -32.9,
+    "uscite": -15.8,
     "passo_corsa_min_km": null
    }
   }
@@ -1519,10 +1519,10 @@
  ],
  "carico": {
   "unita": "minuti di allenamento al giorno (media 7 gg / media 28 gg)",
-  "data_riferimento": "2026-12-18",
+  "data_riferimento": "2026-12-19",
   "acuto_min_die": 10.5,
-  "cronico_min_die": 19.8,
-  "rapporto": 0.53,
+  "cronico_min_die": 19.1,
+  "rapporto": 0.55,
   "semaforo": "basso",
   "soglie": {
    "basso": "<0.8",
@@ -1531,12 +1531,6 @@
   },
   "nota": "Indicazione orientativa, non un parere medico o di allenamento.",
   "serie": [
-   {
-    "data": "2026-09-20",
-    "acuto_min_die": 55.1,
-    "cronico_min_die": 40.6,
-    "rapporto": 1.36
-   },
    {
     "data": "2026-09-21",
     "acuto_min_die": 58.0,
@@ -2070,6 +2064,12 @@
     "acuto_min_die": 10.5,
     "cronico_min_die": 19.8,
     "rapporto": 0.53
+   },
+   {
+    "data": "2026-12-19",
+    "acuto_min_die": 10.5,
+    "cronico_min_die": 19.1,
+    "rapporto": 0.55
    }
   ]
  },
@@ -2077,11 +2077,6 @@
   "disponibile": true,
   "serie": {
    "sonno_ore": [
-    {
-     "data": "2026-11-19",
-     "valore": 7.2,
-     "media_7gg": 7.44
-    },
     {
      "data": "2026-11-20",
      "valore": 8.17,
@@ -2230,11 +2225,6 @@
    ],
    "sonno_punteggio": [
     {
-     "data": "2026-11-19",
-     "valore": 90.0,
-     "media_7gg": 81.86
-    },
-    {
      "data": "2026-11-20",
      "valore": 94.0,
      "media_7gg": 84.14
@@ -2382,11 +2372,6 @@
    ],
    "hrv": [
     {
-     "data": "2026-11-19",
-     "valore": 91.0,
-     "media_7gg": 83.57
-    },
-    {
      "data": "2026-11-20",
      "valore": 93.0,
      "media_7gg": 85.0
@@ -2457,34 +2442,44 @@
      "media_7gg": 81.43
     },
     {
+     "data": "2026-12-04",
+     "valore": 96.0,
+     "media_7gg": 87.71
+    },
+    {
+     "data": "2026-12-07",
+     "valore": 61.0,
+     "media_7gg": 83.6
+    },
+    {
      "data": "2026-12-08",
      "valore": 81.0,
-     "media_7gg": 89.0
+     "media_7gg": 84.8
     },
     {
      "data": "2026-12-09",
      "valore": 54.0,
-     "media_7gg": 75.33
+     "media_7gg": 76.6
     },
     {
      "data": "2026-12-10",
      "valore": 91.0,
-     "media_7gg": 75.33
+     "media_7gg": 76.6
     },
     {
      "data": "2026-12-11",
      "valore": 74.0,
-     "media_7gg": 75.0
+     "media_7gg": 72.2
     },
     {
      "data": "2026-12-12",
      "valore": 53.0,
-     "media_7gg": 70.6
+     "media_7gg": 69.0
     },
     {
      "data": "2026-12-13",
      "valore": 29.0,
-     "media_7gg": 63.67
+     "media_7gg": 63.29
     },
     {
      "data": "2026-12-14",
@@ -2513,11 +2508,6 @@
     }
    ],
    "fc_riposo": [
-    {
-     "data": "2026-11-19",
-     "valore": 40.0,
-     "media_7gg": 41.43
-    },
     {
      "data": "2026-11-20",
      "valore": 40.0,
@@ -2662,14 +2652,14 @@
      "data": "2026-12-18",
      "valore": 49.0,
      "media_7gg": 46.14
+    },
+    {
+     "data": "2026-12-19",
+     "valore": 50.0,
+     "media_7gg": 46.57
     }
    ],
    "body_battery_max": [
-    {
-     "data": "2026-11-19",
-     "valore": 100.0,
-     "media_7gg": 88.86
-    },
     {
      "data": "2026-11-20",
      "valore": 100.0,
@@ -2814,14 +2804,14 @@
      "data": "2026-12-18",
      "valore": 24.0,
      "media_7gg": 54.43
+    },
+    {
+     "data": "2026-12-19",
+     "valore": 5.0,
+     "media_7gg": 46.43
     }
    ],
    "body_battery_min": [
-    {
-     "data": "2026-11-19",
-     "valore": 34.0,
-     "media_7gg": 22.0
-    },
     {
      "data": "2026-11-20",
      "valore": 26.0,
@@ -2966,14 +2956,14 @@
      "data": "2026-12-18",
      "valore": 5.0,
      "media_7gg": 7.57
+    },
+    {
+     "data": "2026-12-19",
+     "valore": 5.0,
+     "media_7gg": 7.57
     }
    ],
    "stress": [
-    {
-     "data": "2026-11-19",
-     "valore": 21.0,
-     "media_7gg": 25.86
-    },
     {
      "data": "2026-11-20",
      "valore": 28.0,
@@ -3116,16 +3106,16 @@
     },
     {
      "data": "2026-12-18",
-     "valore": 42.0,
-     "media_7gg": 41.57
+     "valore": 45.0,
+     "media_7gg": 42.0
+    },
+    {
+     "data": "2026-12-19",
+     "valore": 34.0,
+     "media_7gg": 39.86
     }
    ],
    "passi": [
-    {
-     "data": "2026-11-19",
-     "valore": 8095.0,
-     "media_7gg": 13440.29
-    },
     {
      "data": "2026-11-20",
      "valore": 11107.0,
@@ -3268,16 +3258,11 @@
     },
     {
      "data": "2026-12-18",
-     "valore": 5825.0,
-     "media_7gg": 10398.29
+     "valore": 6666.0,
+     "media_7gg": 10518.43
     }
    ],
    "peso_kg": [
-    {
-     "data": "2026-11-19",
-     "valore": 82.6,
-     "media_7gg": 83.35
-    },
     {
      "data": "2026-11-20",
      "valore": 82.2,
@@ -3375,11 +3360,6 @@
     }
    ],
    "spo2": [
-    {
-     "data": "2026-11-19",
-     "valore": 95.0,
-     "media_7gg": 94.43
-    },
     {
      "data": "2026-11-20",
      "valore": 94.0,
@@ -3524,14 +3504,14 @@
      "data": "2026-12-18",
      "valore": 95.0,
      "media_7gg": 95.43
+    },
+    {
+     "data": "2026-12-19",
+     "valore": 93.0,
+     "media_7gg": 95.0
     }
    ],
    "sonno_profondo_min": [
-    {
-     "data": "2026-11-19",
-     "valore": 66.0,
-     "media_7gg": 61.29
-    },
     {
      "data": "2026-11-20",
      "valore": 67.0,
@@ -3680,11 +3660,6 @@
    ],
    "sonno_rem_min": [
     {
-     "data": "2026-11-19",
-     "valore": 104.0,
-     "media_7gg": 90.29
-    },
-    {
      "data": "2026-11-20",
      "valore": 125.0,
      "media_7gg": 94.86
@@ -3831,11 +3806,6 @@
     }
    ],
    "sonno_leggero_min": [
-    {
-     "data": "2026-11-19",
-     "valore": 262.0,
-     "media_7gg": 294.86
-    },
     {
      "data": "2026-11-20",
      "valore": 298.0,
@@ -3984,11 +3954,6 @@
    ],
    "sonno_sveglio_min": [
     {
-     "data": "2026-11-19",
-     "valore": 1.0,
-     "media_7gg": 14.14
-    },
-    {
      "data": "2026-11-20",
      "valore": 8.0,
      "media_7gg": 11.14
@@ -4136,10 +4101,10 @@
    ]
   },
   "motivo": null,
-  "ultimo_giorno": "2026-12-18",
+  "ultimo_giorno": "2026-12-19",
   "finestra_serie": [
-   "2026-11-19",
-   "2026-12-18"
+   "2026-11-20",
+   "2026-12-19"
   ],
   "metriche_disponibili": [
    "sonno_ore",
@@ -4172,57 +4137,57 @@
     "sveglio": 0
    },
    "media_7gg_min": {
-    "profondo": 61.0,
-    "rem": 78.0,
-    "leggero": 278.0,
-    "sveglio": 17.0
+    "profondo": 62.0,
+    "rem": 71.0,
+    "leggero": 270.0,
+    "sveglio": 18.0
    },
-   "giorni_7gg": 7
+   "giorni_7gg": 6
   },
   "sintesi": {
    "sonno_ore": {
-    "media_7gg": 6.96,
-    "media_28gg_prec": 7.62,
-    "giorni_7gg": 7
+    "media_7gg": 6.72,
+    "media_28gg_prec": 7.64,
+    "giorni_7gg": 6
    },
    "hrv": {
-    "media_7gg": 56.0,
-    "media_28gg_prec": 78.04,
-    "giorni_7gg": 7
+    "media_7gg": 56.5,
+    "media_28gg_prec": 77.0,
+    "giorni_7gg": 6
    },
    "stress": {
-    "media_7gg": 41.57,
-    "media_28gg_prec": 29.64,
+    "media_7gg": 39.86,
+    "media_28gg_prec": 30.54,
     "giorni_7gg": 7
    },
    "body_battery_max": {
-    "media_7gg": 54.43,
-    "media_28gg_prec": 82.07,
+    "media_7gg": 46.43,
+    "media_28gg_prec": 80.93,
     "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 10398.29,
-    "media_28gg_prec": 11222.36,
-    "giorni_7gg": 7
+    "media_7gg": 10495.33,
+    "media_28gg_prec": 11001.43,
+    "giorni_7gg": 6
    },
    "sonno_punteggio": {
-    "media_7gg": 65.71,
-    "media_28gg_prec": 77.82,
-    "giorni_7gg": 7
+    "media_7gg": 63.5,
+    "media_28gg_prec": 77.5,
+    "giorni_7gg": 6
    },
    "fc_riposo": {
-    "media_7gg": 46.14,
-    "media_28gg_prec": 42.32,
+    "media_7gg": 46.57,
+    "media_28gg_prec": 42.54,
     "giorni_7gg": 7
    },
    "spo2": {
-    "media_7gg": 95.43,
-    "media_28gg_prec": 94.54,
+    "media_7gg": 95.0,
+    "media_28gg_prec": 94.57,
     "giorni_7gg": 7
    }
   },
   "hrv_stato_30gg": {
-   "BALANCED": 17,
+   "BALANCED": 18,
    "UNBALANCED": 8,
    "LOW": 1
   }
@@ -4495,21 +4460,21 @@
   ],
   "abitudini": [
    "L'attività più frequente è corsa: 1871 uscite su 2478.",
-   "Negli ultimi 90 giorni il giorno più attivo è la domenica: 14 uscite su 65.",
+   "Negli ultimi 90 giorni il giorno più attivo è la domenica: 12 uscite su 63.",
    "In 12 delle ultime 12 settimane hai fatto almeno 3 uscite.",
    "Rispetto agli stessi 30 giorni del 2025: 9,6 ore contro 12,5, −23%."
   ],
   "recupero": [
    "Rispetto alle 4 settimane prima: peggio sonno, punteggio del sonno, battito a riposo, HRV e stress.",
    "Carico basso, sotto l'abituale. Il picco degli ultimi 90 giorni è stato 2,32 l'11 dicembre.",
-   "Dopo i giorni più pesanti (da 75 minuti in su) l'HRV della notte è in media 86 ms, contro 78 negli altri giorni.",
+   "Dopo i giorni più pesanti l'HRV della notte resta simile agli altri (77 contro 78 ms): il recupero tiene.",
    "HRV di stanotte 32 ms, sotto la media della settimana (62): vale la pena ascoltare come stai.",
    "Per il menisco contano più fisioterapista e sensazioni di questi numeri."
   ],
   "proiezioni": [
    "Peso 80,4 kg: target di 82 kg raggiunto.",
    "Settimana in corso: 0,0 km. Per la tua media (26,1 km) ne mancano 26,1 entro domenica.",
-   "Dicembre: 16,6 km finora, al ritmo attuale circa 29 a fine mese (novembre: 88)."
+   "Dicembre: 16,6 km finora, al ritmo attuale circa 27 a fine mese (novembre: 88)."
   ]
  },
  "nota_footer": "Il dislivello manca in 173 attività su 2478. Il passo di corsa si basa su 0 uscite negli ultimi 30 giorni e su 0 negli ultimi 7: da leggere con cautela.",
@@ -4525,9 +4490,9 @@
  ],
  "salita": {
   "d30": 853.0,
-  "d30_prec": 959.0,
+  "d30_prec": 944.0,
   "m_per_km_30": 51.0,
-  "m_per_km_30_prec": 6.0,
+  "m_per_km_30_prec": 7.0,
   "anno": 18553.0,
   "anno_prec_stessa_data": 13495.0,
   "anno_corrente": 2026,
@@ -4623,19 +4588,19 @@
    },
    {
     "nome": "Battito a riposo",
-    "valore": "49 bpm",
-    "rif": "media 7 giorni 45",
+    "valore": "50 bpm",
+    "rif": "media 7 giorni 46",
     "punti": -1
    },
    {
     "nome": "Body Battery",
-    "valore": "24",
-    "rif": "media 7 giorni 64",
+    "valore": "5",
+    "rif": "media 7 giorni 54",
     "punti": -1
    },
    {
     "nome": "Carico",
-    "valore": "0,53",
+    "valore": "0,55",
     "rif": "zona abituale 0,8-1,3",
     "punti": 1
    }

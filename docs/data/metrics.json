@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-20",
- "generato_alle": "17:09",
+ "generato_alle": "21:03",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -3121,8 +3121,8 @@
     },
     {
      "data": "2026-12-20",
-     "valore": 11.0,
-     "media_7gg": 32.14
+     "valore": 19.0,
+     "media_7gg": 33.29
     }
    ],
    "passi": [
@@ -3273,8 +3273,8 @@
     },
     {
      "data": "2026-12-20",
-     "valore": 66.0,
-     "media_7gg": 8532.86
+     "valore": 4831.0,
+     "media_7gg": 9213.57
     }
    ],
    "peso_kg": [
@@ -4186,7 +4186,7 @@
     "giorni_7gg": 7
    },
    "stress": {
-    "media_7gg": 32.14,
+    "media_7gg": 33.29,
     "media_28gg_prec": 31.64,
     "giorni_7gg": 7
    },
@@ -4196,7 +4196,7 @@
     "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 8532.86,
+    "media_7gg": 9213.57,
     "media_28gg_prec": 10558.75,
     "giorni_7gg": 7
    },
@@ -4495,7 +4495,7 @@
    "Rispetto agli stessi 30 giorni del 2025: 9,6 ore contro 11,5, −16%."
   ],
   "recupero": [
-   "Rispetto alle 4 settimane prima: peggio sonno, punteggio del sonno, battito a riposo e HRV; stabile stress.",
+   "Rispetto alle 4 settimane prima: peggio sonno, punteggio del sonno, battito a riposo, HRV e stress.",
    "Carico basso, sotto l'abituale. Il picco degli ultimi 90 giorni è stato 2,32 l'11 dicembre.",
    "Per il menisco contano più fisioterapista e sensazioni di questi numeri."
   ],

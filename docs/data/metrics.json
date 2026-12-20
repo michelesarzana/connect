@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-20",
- "generato_alle": "00:54",
+ "generato_alle": "05:57",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -2645,8 +2645,13 @@
     },
     {
      "data": "2026-12-19",
-     "valore": 49.0,
-     "media_7gg": 46.43
+     "valore": 43.0,
+     "media_7gg": 45.57
+    },
+    {
+     "data": "2026-12-20",
+     "valore": 48.0,
+     "media_7gg": 45.57
     }
    ],
    "body_battery_max": [
@@ -2792,8 +2797,13 @@
     },
     {
      "data": "2026-12-19",
-     "valore": 39.0,
-     "media_7gg": 51.29
+     "valore": 47.0,
+     "media_7gg": 52.43
+    },
+    {
+     "data": "2026-12-20",
+     "valore": 53.0,
+     "media_7gg": 56.57
     }
    ],
    "body_battery_min": [
@@ -2941,6 +2951,11 @@
      "data": "2026-12-19",
      "valore": 5.0,
      "media_7gg": 7.57
+    },
+    {
+     "data": "2026-12-20",
+     "valore": 47.0,
+     "media_7gg": 13.57
     }
    ],
    "stress": [
@@ -3086,8 +3101,13 @@
     },
     {
      "data": "2026-12-19",
-     "valore": 32.0,
-     "media_7gg": 39.57
+     "valore": 29.0,
+     "media_7gg": 39.14
+    },
+    {
+     "data": "2026-12-20",
+     "valore": 17.0,
+     "media_7gg": 33.0
     }
    ],
    "passi": [
@@ -3233,8 +3253,8 @@
     },
     {
      "data": "2026-12-19",
-     "valore": 4955.0,
-     "media_7gg": 9703.86
+     "valore": 6159.0,
+     "media_7gg": 9875.86
     }
    ],
    "peso_kg": [
@@ -3473,6 +3493,11 @@
     {
      "data": "2026-12-19",
      "valore": 93.0,
+     "media_7gg": 95.0
+    },
+    {
+     "data": "2026-12-20",
+     "valore": 95.0,
      "media_7gg": 95.0
     }
    ],
@@ -4121,17 +4146,17 @@
     "giorni_7gg": 6
    },
    "stress": {
-    "media_7gg": 36.17,
+    "media_7gg": 33.0,
     "media_28gg_prec": 31.64,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "body_battery_max": {
-    "media_7gg": 55.83,
+    "media_7gg": 56.57,
     "media_28gg_prec": 78.71,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 9743.33,
+    "media_7gg": 9944.0,
     "media_28gg_prec": 10558.75,
     "giorni_7gg": 6
    },
@@ -4141,14 +4166,14 @@
     "giorni_7gg": 6
    },
    "fc_riposo": {
-    "media_7gg": 46.17,
+    "media_7gg": 45.57,
     "media_28gg_prec": 42.79,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "spo2": {
     "media_7gg": 95.0,
     "media_28gg_prec": 94.57,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    }
   },
   "hrv_stato_30gg": {
@@ -4536,7 +4561,7 @@
   "disponibile": true,
   "livello": "normale",
   "frase": "Giornata normale: allenamento come da programma.",
-  "punteggio": 0,
+  "punteggio": 1,
   "fattori": [
    {
     "nome": "HRV",
@@ -4552,15 +4577,15 @@
    },
    {
     "nome": "Battito a riposo",
-    "valore": "49 bpm",
+    "valore": "48 bpm",
     "rif": "media 7 giorni 46",
     "punti": 0
    },
    {
     "nome": "Body Battery",
-    "valore": "39",
-    "rif": "media 7 giorni 54",
-    "punti": -1
+    "valore": "53",
+    "rif": "media 7 giorni 52",
+    "punti": 0
    },
    {
     "nome": "Carico",

@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-21",
- "generato_alle": "16:12",
+ "generato_alle": "23:39",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -2973,8 +2973,8 @@
     },
     {
      "data": "2026-12-21",
-     "valore": 31.0,
-     "media_7gg": 15.29
+     "valore": 20.0,
+     "media_7gg": 13.71
     }
    ],
    "stress": [
@@ -3125,8 +3125,8 @@
     },
     {
      "data": "2026-12-21",
-     "valore": 38.0,
-     "media_7gg": 35.43
+     "valore": 40.0,
+     "media_7gg": 35.71
     }
    ],
    "passi": [
@@ -3277,8 +3277,8 @@
     },
     {
      "data": "2026-12-21",
-     "valore": 6413.0,
-     "media_7gg": 8362.86
+     "valore": 11721.0,
+     "media_7gg": 9121.14
     }
    ],
    "peso_kg": [
@@ -4190,7 +4190,7 @@
     "giorni_7gg": 7
    },
    "stress": {
-    "media_7gg": 35.43,
+    "media_7gg": 35.71,
     "media_28gg_prec": 31.75,
     "giorni_7gg": 7
    },
@@ -4200,7 +4200,7 @@
     "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 8362.86,
+    "media_7gg": 9121.14,
     "media_28gg_prec": 10690.64,
     "giorni_7gg": 7
    },

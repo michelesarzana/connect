@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-22",
- "generato_alle": "12:34",
+ "generato_alle": "20:19",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -2465,34 +2465,44 @@
      "media_7gg": 78.71
     },
     {
+     "data": "2026-12-09",
+     "valore": 54.0,
+     "media_7gg": 72.5
+    },
+    {
+     "data": "2026-12-10",
+     "valore": 91.0,
+     "media_7gg": 72.5
+    },
+    {
      "data": "2026-12-11",
      "valore": 74.0,
-     "media_7gg": 67.0
+     "media_7gg": 68.83
     },
     {
      "data": "2026-12-12",
      "valore": 53.0,
-     "media_7gg": 68.5
+     "media_7gg": 69.83
     },
     {
      "data": "2026-12-13",
      "valore": 29.0,
-     "media_7gg": 54.25
+     "media_7gg": 60.33
     },
     {
      "data": "2026-12-14",
      "valore": 70.0,
-     "media_7gg": 56.5
+     "media_7gg": 61.83
     },
     {
      "data": "2026-12-15",
      "valore": 88.0,
-     "media_7gg": 62.8
+     "media_7gg": 65.57
     },
     {
      "data": "2026-12-16",
      "valore": 45.0,
-     "media_7gg": 59.83
+     "media_7gg": 64.29
     },
     {
      "data": "2026-12-17",
@@ -4185,7 +4195,7 @@
    },
    "hrv": {
     "media_7gg": 58.71,
-    "media_28gg_prec": 74.36,
+    "media_28gg_prec": 74.22,
     "giorni_7gg": 7
    },
    "stress": {
@@ -4220,7 +4230,7 @@
    }
   },
   "hrv_stato_30gg": {
-   "BALANCED": 14,
+   "BALANCED": 16,
    "UNBALANCED": 10,
    "LOW": 3
   }

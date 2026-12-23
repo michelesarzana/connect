@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-23",
- "generato_alle": "15:53",
+ "generato_alle": "21:40",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -3280,8 +3280,8 @@
     },
     {
      "data": "2026-12-23",
-     "valore": 492.0,
-     "media_7gg": 8014.29
+     "valore": 525.0,
+     "media_7gg": 8019.0
     }
    ],
    "peso_kg": [
@@ -4193,7 +4193,7 @@
     "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 8014.29,
+    "media_7gg": 8019.0,
     "media_28gg_prec": 10513.25,
     "giorni_7gg": 7
    },

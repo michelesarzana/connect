@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-24",
- "generato_alle": "02:27",
+ "generato_alle": "09:50",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -1259,11 +1259,15 @@
    {
     "data": "2026-12-23",
     "kg": 80.4
+   },
+   {
+    "data": "2026-12-24",
+    "kg": 80.0
    }
   ],
-  "attuale": 80.4,
-  "data_attuale": "2026-12-23",
-  "trend_kg_sett": -0.62,
+  "attuale": 80.0,
+  "data_attuale": "2026-12-24",
+  "trend_kg_sett": -0.61,
   "settimane_al_target": null,
   "data_stimata": null
  },
@@ -2233,6 +2237,11 @@
      "data": "2026-12-23",
      "valore": 4.15,
      "media_7gg": 6.91
+    },
+    {
+     "data": "2026-12-24",
+     "valore": 8.57,
+     "media_7gg": 7.05
     }
    ],
    "sonno_punteggio": [
@@ -2380,6 +2389,11 @@
      "data": "2026-12-23",
      "valore": 52.0,
      "media_7gg": 67.0
+    },
+    {
+     "data": "2026-12-24",
+     "valore": 84.0,
+     "media_7gg": 66.57
     }
    ],
    "hrv": [
@@ -2512,6 +2526,11 @@
      "data": "2026-12-23",
      "valore": 44.0,
      "media_7gg": 58.57
+    },
+    {
+     "data": "2026-12-24",
+     "valore": 64.0,
+     "media_7gg": 57.0
     }
    ],
    "fc_riposo": [
@@ -2662,8 +2681,8 @@
     },
     {
      "data": "2026-12-24",
-     "valore": 48.0,
-     "media_7gg": 45.43
+     "valore": 46.0,
+     "media_7gg": 45.14
     }
    ],
    "body_battery_max": [
@@ -2814,8 +2833,8 @@
     },
     {
      "data": "2026-12-24",
-     "valore": 19.0,
-     "media_7gg": 55.43
+     "valore": 68.0,
+     "media_7gg": 62.43
     }
    ],
    "body_battery_min": [
@@ -3118,8 +3137,8 @@
     },
     {
      "data": "2026-12-24",
-     "valore": 24.0,
-     "media_7gg": 31.57
+     "valore": 20.0,
+     "media_7gg": 31.0
     }
    ],
    "passi": [
@@ -3270,8 +3289,8 @@
     },
     {
      "data": "2026-12-24",
-     "valore": 26.0,
-     "media_7gg": 6680.0
+     "valore": 1122.0,
+     "media_7gg": 6836.57
     }
    ],
    "peso_kg": [
@@ -3364,6 +3383,11 @@
      "data": "2026-12-23",
      "valore": 80.4,
      "media_7gg": 80.24
+    },
+    {
+     "data": "2026-12-24",
+     "valore": 80.0,
+     "media_7gg": 80.42
     }
    ],
    "spo2": [
@@ -3509,8 +3533,8 @@
     },
     {
      "data": "2026-12-24",
-     "valore": 94.0,
-     "media_7gg": 94.83
+     "valore": 96.0,
+     "media_7gg": 95.17
     }
    ],
    "sonno_profondo_min": [
@@ -3658,6 +3682,11 @@
      "data": "2026-12-23",
      "valore": 71.0,
      "media_7gg": 53.14
+    },
+    {
+     "data": "2026-12-24",
+     "valore": 65.0,
+     "media_7gg": 52.43
     }
    ],
    "sonno_rem_min": [
@@ -3805,6 +3834,11 @@
      "data": "2026-12-23",
      "valore": 35.0,
      "media_7gg": 71.43
+    },
+    {
+     "data": "2026-12-24",
+     "valore": 121.0,
+     "media_7gg": 78.86
     }
    ],
    "sonno_leggero_min": [
@@ -3952,6 +3986,11 @@
      "data": "2026-12-23",
      "valore": 143.0,
      "media_7gg": 290.14
+    },
+    {
+     "data": "2026-12-24",
+     "valore": 328.0,
+     "media_7gg": 292.0
     }
    ],
    "sonno_sveglio_min": [
@@ -4099,6 +4138,11 @@
      "data": "2026-12-23",
      "valore": 2.0,
      "media_7gg": 5.71
+    },
+    {
+     "data": "2026-12-24",
+     "valore": 45.0,
+     "media_7gg": 12.14
     }
    ]
   },
@@ -4131,59 +4175,59 @@
    "L'ultimo giorno è parziale: passi, stress e Body Battery sono quelli accumulati finora. Il sonno è quello della notte appena conclusa."
   ],
   "fasi_sonno": {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "ultima_notte_min": {
-    "profondo": 71.0,
-    "rem": 35.0,
-    "leggero": 143.0,
-    "sveglio": 2.0
+    "profondo": 65.0,
+    "rem": 121.0,
+    "leggero": 328.0,
+    "sveglio": 45.0
    },
    "media_7gg_min": {
-    "profondo": 50.0,
-    "rem": 72.0,
-    "leggero": 286.0,
-    "sveglio": 7.0
+    "profondo": 52.0,
+    "rem": 79.0,
+    "leggero": 292.0,
+    "sveglio": 12.0
    },
-   "giorni_7gg": 6
+   "giorni_7gg": 7
   },
   "sintesi": {
    "sonno_ore": {
-    "media_7gg": 6.8,
+    "media_7gg": 7.05,
     "media_28gg_prec": 7.62,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "hrv": {
-    "media_7gg": 55.83,
+    "media_7gg": 57.0,
     "media_28gg_prec": 72.12,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "stress": {
-    "media_7gg": 31.57,
+    "media_7gg": 31.0,
     "media_28gg_prec": 33.04,
     "giorni_7gg": 7
    },
    "body_battery_max": {
-    "media_7gg": 55.43,
+    "media_7gg": 62.43,
     "media_28gg_prec": 75.5,
     "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 6680.0,
+    "media_7gg": 6836.57,
     "media_28gg_prec": 10606.14,
     "giorni_7gg": 7
    },
    "sonno_punteggio": {
-    "media_7gg": 63.67,
+    "media_7gg": 66.57,
     "media_28gg_prec": 75.29,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "fc_riposo": {
-    "media_7gg": 45.43,
+    "media_7gg": 45.14,
     "media_28gg_prec": 43.25,
     "giorni_7gg": 7
    },
    "spo2": {
-    "media_7gg": 94.83,
+    "media_7gg": 95.17,
     "media_28gg_prec": 94.79,
     "giorni_7gg": 6
    }
@@ -4191,7 +4235,7 @@
   "hrv_stato_30gg": {
    "BALANCED": 12,
    "UNBALANCED": 11,
-   "LOW": 3
+   "LOW": 4
   }
  },
  "ultime_attivita": [
@@ -4470,11 +4514,10 @@
    "Rispetto alle 4 settimane prima: meglio stress; peggio sonno, punteggio del sonno, battito a riposo e HRV.",
    "Carico basso, sotto l'abituale. Il picco degli ultimi 90 giorni è stato 2,32 l'11 dicembre.",
    "Dopo i giorni più pesanti (da 75 minuti in su) l'HRV della notte è in media 79 ms, contro 76 negli altri giorni.",
-   "HRV di stanotte 44 ms, sotto la media della settimana (59): vale la pena ascoltare come stai.",
    "Per il menisco contano più fisioterapista e sensazioni di questi numeri."
   ],
   "proiezioni": [
-   "Peso 80,4 kg: target di 82 kg raggiunto.",
+   "Peso 80,0 kg: target di 82 kg raggiunto.",
    "Settimana in corso: 0,0 km. Per la tua media (23,9 km) ne mancano 23,9 entro domenica.",
    "Dicembre: 16,6 km finora, al ritmo attuale circa 21 a fine mese (novembre: 88)."
   ]
@@ -4572,33 +4615,33 @@
  },
  "prontezza": {
   "disponibile": true,
-  "livello": "scarica",
-  "frase": "Giornata da scarico: facile, corta o riposo.",
-  "punteggio": -3,
+  "livello": "normale",
+  "frase": "Giornata normale: allenamento come da programma.",
+  "punteggio": 1,
   "fattori": [
    {
     "nome": "HRV",
-    "valore": "44 ms",
+    "valore": "64 ms",
     "rif": "media 7 notti 59",
     "punti": -1
    },
    {
     "nome": "Sonno",
-    "valore": "4,2 h",
-    "rif": "media 28 notti 7,5",
-    "punti": -1
+    "valore": "8,6 h",
+    "rif": "media 28 notti 7,4",
+    "punti": 1
    },
    {
     "nome": "Battito a riposo",
-    "valore": "48 bpm",
+    "valore": "46 bpm",
     "rif": "media 7 giorni 45",
-    "punti": -1
+    "punti": 0
    },
    {
     "nome": "Body Battery",
-    "valore": "19",
+    "valore": "68",
     "rif": "media 7 giorni 64",
-    "punti": -1
+    "punti": 0
    },
    {
     "nome": "Carico",

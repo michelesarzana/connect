@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-24",
- "generato_alle": "17:29",
+ "generato_alle": "22:59",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -3137,8 +3137,8 @@
     },
     {
      "data": "2026-12-24",
-     "valore": 24.0,
-     "media_7gg": 31.57
+     "valore": 42.0,
+     "media_7gg": 34.14
     }
    ],
    "passi": [
@@ -3289,8 +3289,8 @@
     },
     {
      "data": "2026-12-24",
-     "valore": 7887.0,
-     "media_7gg": 7803.0
+     "valore": 12773.0,
+     "media_7gg": 8501.0
     }
    ],
    "peso_kg": [
@@ -4202,7 +4202,7 @@
     "giorni_7gg": 7
    },
    "stress": {
-    "media_7gg": 31.57,
+    "media_7gg": 34.14,
     "media_28gg_prec": 33.04,
     "giorni_7gg": 7
    },
@@ -4212,7 +4212,7 @@
     "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 7803.0,
+    "media_7gg": 8501.0,
     "media_28gg_prec": 10606.14,
     "giorni_7gg": 7
    },
@@ -4511,7 +4511,7 @@
    "Rispetto agli stessi 30 giorni del 2025: 9,9 ore contro 16,5, −40%."
   ],
   "recupero": [
-   "Rispetto alle 4 settimane prima: meglio stress; peggio sonno, punteggio del sonno, battito a riposo e HRV.",
+   "Rispetto alle 4 settimane prima: peggio sonno, punteggio del sonno, battito a riposo, HRV e stress.",
    "Carico basso, sotto l'abituale. Il picco degli ultimi 90 giorni è stato 2,32 l'11 dicembre.",
    "Dopo i giorni più pesanti (da 75 minuti in su) l'HRV della notte è in media 79 ms, contro 76 negli altri giorni.",
    "Per il menisco contano più fisioterapista e sensazioni di questi numeri."

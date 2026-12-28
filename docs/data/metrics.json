@@ -1,6 +1,6 @@
 {
  "generato_il": "2026-12-28",
- "generato_alle": "00:51",
+ "generato_alle": "07:24",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -2453,34 +2453,39 @@
      "media_7gg": 70.57
     },
     {
+     "data": "2026-12-15",
+     "valore": 88.0,
+     "media_7gg": 76.75
+    },
+    {
      "data": "2026-12-16",
      "valore": 45.0,
-     "media_7gg": 70.0
+     "media_7gg": 74.5
     },
     {
      "data": "2026-12-17",
      "valore": 75.0,
-     "media_7gg": 64.67
+     "media_7gg": 70.5
     },
     {
      "data": "2026-12-18",
      "valore": 32.0,
-     "media_7gg": 50.67
+     "media_7gg": 60.0
     },
     {
      "data": "2026-12-19",
      "valore": 47.0,
-     "media_7gg": 49.75
+     "media_7gg": 57.4
     },
     {
      "data": "2026-12-20",
      "valore": 88.0,
-     "media_7gg": 57.4
+     "media_7gg": 62.5
     },
     {
      "data": "2026-12-21",
      "valore": 45.0,
-     "media_7gg": 55.33
+     "media_7gg": 60.0
     },
     {
      "data": "2026-12-22",
@@ -2658,6 +2663,11 @@
      "data": "2026-12-27",
      "valore": 45.0,
      "media_7gg": 45.71
+    },
+    {
+     "data": "2026-12-28",
+     "valore": 50.0,
+     "media_7gg": 46.14
     }
    ],
    "body_battery_max": [
@@ -2805,6 +2815,11 @@
      "data": "2026-12-27",
      "valore": 84.0,
      "media_7gg": 64.0
+    },
+    {
+     "data": "2026-12-28",
+     "valore": 16.0,
+     "media_7gg": 58.86
     }
    ],
    "body_battery_min": [
@@ -2950,8 +2965,13 @@
     },
     {
      "data": "2026-12-27",
-     "valore": 25.0,
-     "media_7gg": 12.0
+     "valore": 16.0,
+     "media_7gg": 10.71
+    },
+    {
+     "data": "2026-12-28",
+     "valore": 14.0,
+     "media_7gg": 10.71
     }
    ],
    "stress": [
@@ -3097,8 +3117,13 @@
     },
     {
      "data": "2026-12-27",
-     "valore": 29.0,
-     "media_7gg": 34.71
+     "valore": 33.0,
+     "media_7gg": 35.29
+    },
+    {
+     "data": "2026-12-28",
+     "valore": 47.0,
+     "media_7gg": 36.57
     }
    ],
    "passi": [
@@ -3244,8 +3269,13 @@
     },
     {
      "data": "2026-12-27",
-     "valore": 11516.0,
-     "media_7gg": 10134.43
+     "valore": 12104.0,
+     "media_7gg": 10218.43
+    },
+    {
+     "data": "2026-12-28",
+     "valore": 91.0,
+     "media_7gg": 8426.14
     }
    ],
    "peso_kg": [
@@ -3475,6 +3505,11 @@
      "data": "2026-12-27",
      "valore": 93.0,
      "media_7gg": 94.67
+    },
+    {
+     "data": "2026-12-28",
+     "valore": 92.0,
+     "media_7gg": 94.0
     }
    ],
    "sonno_profondo_min": [
@@ -4118,23 +4153,23 @@
    },
    "hrv": {
     "media_7gg": 59.83,
-    "media_28gg_prec": 70.67,
+    "media_28gg_prec": 71.36,
     "giorni_7gg": 6
    },
    "stress": {
-    "media_7gg": 34.17,
+    "media_7gg": 36.57,
     "media_28gg_prec": 33.07,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "body_battery_max": {
-    "media_7gg": 66.0,
+    "media_7gg": 58.86,
     "media_28gg_prec": 71.57,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 9717.33,
+    "media_7gg": 8426.14,
     "media_28gg_prec": 10595.61,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "sonno_punteggio": {
     "media_7gg": 71.67,
@@ -4142,19 +4177,19 @@
     "giorni_7gg": 6
    },
    "fc_riposo": {
-    "media_7gg": 45.5,
+    "media_7gg": 46.14,
     "media_28gg_prec": 43.82,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "spo2": {
-    "media_7gg": 94.4,
+    "media_7gg": 94.0,
     "media_28gg_prec": 94.75,
-    "giorni_7gg": 5
+    "giorni_7gg": 6
    }
   },
   "hrv_stato_30gg": {
    "BALANCED": 13,
-   "UNBALANCED": 8,
+   "UNBALANCED": 9,
    "LOW": 4
   }
  },
@@ -4535,9 +4570,9 @@
  },
  "prontezza": {
   "disponibile": true,
-  "livello": "normale",
-  "frase": "Giornata normale: allenamento come da programma.",
-  "punteggio": 1,
+  "livello": "scarica",
+  "frase": "Giornata da scarico: facile, corta o riposo.",
+  "punteggio": -2,
   "fattori": [
    {
     "nome": "HRV",
@@ -4553,15 +4588,15 @@
    },
    {
     "nome": "Battito a riposo",
-    "valore": "45 bpm",
-    "rif": "media 7 giorni 45",
-    "punti": 0
+    "valore": "50 bpm",
+    "rif": "media 7 giorni 46",
+    "punti": -1
    },
    {
     "nome": "Body Battery",
-    "valore": "84",
-    "rif": "media 7 giorni 66",
-    "punti": 1
+    "valore": "16",
+    "rif": "media 7 giorni 64",
+    "punti": -1
    },
    {
     "nome": "Carico",

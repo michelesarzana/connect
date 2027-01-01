@@ -1,6 +1,6 @@
 {
  "generato_il": "2027-01-01",
- "generato_alle": "01:32",
+ "generato_alle": "17:44",
  "peso": {
   "target": 82.0,
   "serie": [
@@ -2237,6 +2237,11 @@
      "data": "2026-12-31",
      "valore": 8.28,
      "media_7gg": 7.68
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 6.81,
+     "media_7gg": 7.5
     }
    ],
    "sonno_punteggio": [
@@ -2384,6 +2389,11 @@
      "data": "2026-12-31",
      "valore": 50.0,
      "media_7gg": 61.43
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 45.0,
+     "media_7gg": 61.0
     }
    ],
    "hrv": [
@@ -2516,6 +2526,11 @@
      "data": "2026-12-31",
      "valore": 33.0,
      "media_7gg": 47.86
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 49.0,
+     "media_7gg": 48.29
     }
    ],
    "fc_riposo": [
@@ -2663,6 +2678,11 @@
      "data": "2026-12-31",
      "valore": 51.0,
      "media_7gg": 48.0
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 51.0,
+     "media_7gg": 48.29
     }
    ],
    "body_battery_max": [
@@ -2810,6 +2830,11 @@
      "data": "2026-12-31",
      "valore": 33.0,
      "media_7gg": 45.71
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 23.0,
+     "media_7gg": 43.86
     }
    ],
    "body_battery_min": [
@@ -2955,8 +2980,13 @@
     },
     {
      "data": "2026-12-31",
-     "valore": 11.0,
-     "media_7gg": 7.71
+     "valore": 5.0,
+     "media_7gg": 6.86
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 5.0,
+     "media_7gg": 6.71
     }
    ],
    "stress": [
@@ -3102,8 +3132,13 @@
     },
     {
      "data": "2026-12-31",
+     "valore": 54.0,
+     "media_7gg": 41.71
+    },
+    {
+     "data": "2027-01-01",
      "valore": 49.0,
-     "media_7gg": 41.0
+     "media_7gg": 42.29
     }
    ],
    "passi": [
@@ -3249,8 +3284,13 @@
     },
     {
      "data": "2026-12-31",
-     "valore": 5793.0,
-     "media_7gg": 9897.29
+     "valore": 8295.0,
+     "media_7gg": 10254.71
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 2668.0,
+     "media_7gg": 9716.29
     }
    ],
    "peso_kg": [
@@ -3460,6 +3500,11 @@
      "data": "2026-12-31",
      "valore": 91.0,
      "media_7gg": 92.71
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 93.0,
+     "media_7gg": 92.43
     }
    ],
    "sonno_profondo_min": [
@@ -3607,6 +3652,11 @@
      "data": "2026-12-31",
      "valore": 67.0,
      "media_7gg": 47.71
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 96.0,
+     "media_7gg": 56.86
     }
    ],
    "sonno_rem_min": [
@@ -3754,6 +3804,11 @@
      "data": "2026-12-31",
      "valore": 92.0,
      "media_7gg": 58.43
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 24.0,
+     "media_7gg": 54.29
     }
    ],
    "sonno_leggero_min": [
@@ -3901,6 +3956,11 @@
      "data": "2026-12-31",
      "valore": 338.0,
      "media_7gg": 354.71
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 289.0,
+     "media_7gg": 339.0
     }
    ],
    "sonno_sveglio_min": [
@@ -4048,6 +4108,11 @@
      "data": "2026-12-31",
      "valore": 10.0,
      "media_7gg": 15.29
+    },
+    {
+     "data": "2027-01-01",
+     "valore": 24.0,
+     "media_7gg": 15.14
     }
    ]
   },
@@ -4080,67 +4145,67 @@
    "L'ultimo giorno è parziale: passi, stress e Body Battery sono quelli accumulati finora. Il sonno è quello della notte appena conclusa."
   ],
   "fasi_sonno": {
-   "data": "2026-12-31",
+   "data": "2027-01-01",
    "ultima_notte_min": {
-    "profondo": 67.0,
-    "rem": 92.0,
-    "leggero": 338.0,
-    "sveglio": 10.0
+    "profondo": 96.0,
+    "rem": 24.0,
+    "leggero": 289.0,
+    "sveglio": 24.0
    },
    "media_7gg_min": {
-    "profondo": 50.0,
-    "rem": 59.0,
-    "leggero": 347.0,
-    "sveglio": 14.0
+    "profondo": 57.0,
+    "rem": 54.0,
+    "leggero": 339.0,
+    "sveglio": 15.0
    },
-   "giorni_7gg": 6
+   "giorni_7gg": 7
   },
   "sintesi": {
    "sonno_ore": {
-    "media_7gg": 7.62,
+    "media_7gg": 7.5,
     "media_28gg_prec": 7.62,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "hrv": {
-    "media_7gg": 48.17,
+    "media_7gg": 48.29,
     "media_28gg_prec": 70.44,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "stress": {
-    "media_7gg": 40.33,
+    "media_7gg": 42.29,
     "media_28gg_prec": 33.29,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "body_battery_max": {
-    "media_7gg": 47.33,
+    "media_7gg": 43.86,
     "media_28gg_prec": 71.96,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "passi": {
-    "media_7gg": 10474.0,
+    "media_7gg": 9716.29,
     "media_28gg_prec": 10589.96,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "sonno_punteggio": {
-    "media_7gg": 63.67,
+    "media_7gg": 61.0,
     "media_28gg_prec": 73.07,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "fc_riposo": {
-    "media_7gg": 47.83,
+    "media_7gg": 48.29,
     "media_28gg_prec": 44.32,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    },
    "spo2": {
-    "media_7gg": 92.33,
+    "media_7gg": 92.43,
     "media_28gg_prec": 94.96,
-    "giorni_7gg": 6
+    "giorni_7gg": 7
    }
   },
   "hrv_stato_30gg": {
    "BALANCED": 10,
    "UNBALANCED": 10,
-   "LOW": 6
+   "LOW": 7
   }
  },
  "ultime_attivita": [
@@ -4419,8 +4484,7 @@
   "recupero": [
    "Rispetto alle 4 settimane prima: peggio punteggio del sonno, battito a riposo, HRV e stress; stabile sonno.",
    "Carico alto, sopra l'abituale. Il picco degli ultimi 90 giorni è stato 2,32 l'11 dicembre 2026.",
-   "Dopo i giorni più pesanti (da 75 minuti in su) l'HRV della notte è in media 65 ms, contro 76 negli altri giorni.",
-   "Segnale di scarico: HRV di stanotte 33 ms, sotto la media della settimana (52), con il carico alto.",
+   "Dopo i giorni più pesanti (da 75 minuti in su) l'HRV della notte è in media 64 ms, contro 76 negli altri giorni.",
    "Per il menisco contano più fisioterapista e sensazioni di questi numeri."
   ],
   "proiezioni": [
@@ -4523,30 +4587,30 @@
   "disponibile": true,
   "livello": "scarica",
   "frase": "Giornata da scarico: facile, corta o riposo.",
-  "punteggio": -4,
+  "punteggio": -5,
   "fattori": [
    {
     "nome": "HRV",
-    "valore": "33 ms",
-    "rif": "media 7 notti 52",
+    "valore": "49 ms",
+    "rif": "media 7 notti 48",
     "punti": -1
    },
    {
     "nome": "Sonno",
-    "valore": "8,3 h",
+    "valore": "6,8 h",
     "rif": "media 28 notti 7,6",
-    "punti": 1
+    "punti": 0
    },
    {
     "nome": "Battito a riposo",
     "valore": "51 bpm",
-    "rif": "media 7 giorni 47",
+    "rif": "media 7 giorni 48",
     "punti": -1
    },
    {
     "nome": "Body Battery",
-    "valore": "33",
-    "rif": "media 7 giorni 51",
+    "valore": "23",
+    "rif": "media 7 giorni 46",
     "punti": -1
    },
    {
